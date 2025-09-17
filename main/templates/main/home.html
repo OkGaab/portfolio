@@ -1,0 +1,21 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block title %}Home - Meu Portfólio{% endblock %}
+
+{% block content %}
+<section class="d-flex flex-column justify-content-center align-items-center text-center vh-100 bg-light">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-3" data-en="Python & Django Developer" data-pt="Desenvolvedor Python & Django">
+            Desenvolvedor Python & Django
+        </h1>
+        <p class="lead mb-4" data-en="I turn ideas into functional, modern web systems." data-pt="Transformo ideias em sistemas web funcionais, modernos e escaláveis.">
+            Transformo ideias em sistemas web funcionais, modernos e escaláveis.
+        </p>
+        <div>
+            <a href="{% url 'projects' %}" class="btn btn-primary btn-lg me-2" data-en="View Projects" data-pt="Ver Projetos">Ver Projetos</a>
+            <a href="{% url 'contact' %}" class="btn btn-outline-primary btn-lg" data-en="Contact Me" data-pt="Contato">Contato</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

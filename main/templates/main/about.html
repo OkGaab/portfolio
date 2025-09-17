@@ -1,0 +1,37 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block title %}About - Meu Portfólio{% endblock %}
+
+{% block content %}
+<section class="container py-5">
+    <h1 class="mb-4" data-en="About Me" data-pt="Sobre Mim">Sobre Mim</h1>
+    <p data-en="I'm a Python & Django developer passionate about building web applications and working with APIs."
+       data-pt="Sou um desenvolvedor Python & Django apaixonado por criar aplicações web e trabalhar com APIs.">
+       Sou um desenvolvedor Python & Django apaixonado por criar aplicações web e trabalhar com APIs.
+    </p>
+
+    <div class="row mt-4">
+       
+        <div class="col-md-6">
+            <h3 data-en="Skills" data-pt="Habilidades">Habilidades</h3>
+            <ul class="list-group list-group-flush mt-2">
+                <li data-en="Python" data-pt="Python">Python</li>
+                <li data-en="Django" data-pt="Django">Django</li>
+                <li data-en="REST APIs" data-pt="APIs REST">APIs REST</li>
+                <li data-en="HTML / CSS / Bootstrap" data-pt="HTML / CSS / Bootstrap">HTML / CSS / Bootstrap</li>
+                <li data-en="Git / GitHub" data-pt="Git / GitHub">Git / GitHub</li>
+            </ul>
+        </div>
+
+        
+        <div class="col-md-6">
+            <h3 data-en="About Me" data-pt="Mais sobre mim">Mais sobre mim</h3>
+            <p data-en="I enjoy building web apps, learning new technologies, and solving problems. Some of my projects include task manager apps, weather apps, and banking system simulations."
+               data-pt="Adoro criar aplicações web, aprender novas tecnologias e resolver problemas. Alguns dos meus projetos incluem gerenciadores de tarefas, apps de clima e sistemas bancários.">
+               Adoro criar aplicações web, aprender novas tecnologias e resolver problemas. Alguns dos meus projetos incluem gerenciadores de tarefas, apps de clima e sistemas bancários.
+            </p>
+        </div>
+    </div>
+</section>
+{% endblock %}

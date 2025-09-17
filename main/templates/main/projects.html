@@ -1,0 +1,43 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block title %}Projects - Meu Portfólio{% endblock %}
+
+{% block content %}
+<section class="container py-5">
+    <h1 class="mb-4" data-en="Projects" data-pt="Projetos">Projetos</h1>
+    <p class="lead mb-4" data-en="Here are some of my projects." data-pt="Aqui estão alguns dos meus projetos.">
+        Aqui estão alguns dos meus projetos.
+    </p>
+
+    <div class="list-group">
+        <div class="list-group-item mb-3">
+            <h5 data-en="Task Manager" data-pt="Gerenciador de Tarefas">Gerenciador de Tarefas</h5>
+            <p data-en="A simple Django app to manage tasks." data-pt="Um app Django simples para gerenciar tarefas.">
+                Um app Django simples para gerenciar tarefas.
+            </p>
+            <a href="https://github.com/okgaab/task-manager-django" target="_blank" class="btn btn-dark btn-social">
+                <i class="fab fa-github"></i> Ver no GitHub
+            </a>
+        </div>
+        <div class="list-group-item mb-3">
+            <h5 data-en="Weather App" data-pt="Aplicativo de Clima">Aplicativo de Clima</h5>
+            <p data-en="A Python project to check the weather of any city worldwide." data-pt="Um projeto em Python para verificar o clima de qualquer cidade mundial.">
+                Um projeto em Python para verificar o clima de qualquer cidade mundial.
+            </p>
+            <a href="https://github.com/okgaab/weather" target="_blank" class="btn btn-dark btn-social">
+                <i class="fab fa-github"></i> Ver no GitHub
+            </a>
+        </div>
+        <div class="list-group-item mb-3">
+            <h5 data-en="Banking System" data-pt="Sistema Bancário">Sistema Bancário</h5>
+            <p data-en="A mini banking system built with Python using OOP." data-pt="Um mini sistema bancário construído com Python utilizando POO.">
+                Um mini sistema bancário construído com Python utilizando POO.
+            </p>
+            <a href="https://github.com/okgaab/Sistema-bancario-python" target="_blank" class="btn btn-dark btn-social">
+                <i class="fab fa-github"></i> Ver no GitHub
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

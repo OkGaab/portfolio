@@ -1,0 +1,25 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block title %}Contact - Meu Portfólio{% endblock %}
+
+{% block content %}
+<section class="container py-5 text-center">
+    <h1 class="mb-4" data-en="Get in Touch" data-pt="Entre em Contato">Entre em Contato</h1>
+    <p class="lead" data-en="You can find me on social media:" data-pt="Você pode me encontrar nas redes sociais:">
+        Você pode me encontrar nas redes sociais:
+    </p>
+
+    <div class="d-flex justify-content-center gap-3 mt-4">
+        <a href="https://github.com/okgaab" target="_blank" class="btn btn-dark btn-social">
+            <i class="fab fa-github"></i> GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/okgaab" target="_blank" class="btn btn-primary btn-social">
+            <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="https://www.instagram.com/okgaab" target="_blank" class="btn btn-danger btn-social">
+            <i class="fab fa-instagram"></i> Instagram
+        </a>
+    </div>
+</section>
+{% endblock %}

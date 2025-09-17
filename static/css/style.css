@@ -1,0 +1,28 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Botões sociais com ícones */
+.btn-social {
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Sobre: listas e colunas */
+.list-group-item {
+    border: none;
+    padding-left: 0;
+}
+
+h1, h3 {
+    color: #343a40;
+}
+
+/* Cards de projetos */
+.list-group-item h5 {
+    font-weight: 600;
+}
